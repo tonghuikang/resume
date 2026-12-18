@@ -231,6 +231,12 @@ strong {
 	font-weight: bold;
 }
 
+/* Project names - demi bold, between the Projects and Writing headings */
+#projects ~ p:not(#writing ~ p) strong {
+	font-family: "Avenir Next",Avenir,Verdana,sans-serif;
+	font-weight: 600;
+}
+
 /* Hide GitHub button in print view */
 #ghbutton {
 	display: none;

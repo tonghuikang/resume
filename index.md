@@ -43,35 +43,40 @@ Twitter</a>
 ## Experience
 
 **Quora**
-`Nov 2021 - Present`<br>
+`Nov 2021 - Dec 2026`<br>
 Machine Learning Engineer, San Francisco Bay Area
 
-- Main maintainer of AI tooling for the company monorepo
-- Established the internal [agent skills](https://blog.huikang.dev/2026/02/21/skills.html) system and feedback loops
-- Created CLIs and endpoints for AI tools to access almost all internal information
-
 - Designs, implements, and A/B tests changes for Quora feed and digest [recommendations](https://blog.huikang.dev/2025/12/27/papers-I-kept-in-2025.html)
+- Delivered +20% of active hours improvement over the five years
 - Manages the investigation of any issues with retrieval and ranking algorithms
 - Identified gaps and built tools to help the team analyze experiments and manage reliability
 
+- Main maintainer of AI tooling for the company monorepo
+- Established the internal [agent skills](https://blog.huikang.dev/2026/02/21/skills.html) system and feedback loops
+- Prototyped internal message boards for agents to suggest improvements
+- Created CLIs and endpoints for AI tools to access almost all internal information
+
 - Shipped the generation of questions about [recent events](https://www.quora.com/topic/Recent-Events)
+- Maintained prompts to [classify](https://www.linkedin.com/posts/huikang-tong_llms-for-classification-ugcPost-7187226810412068865-8Wsj/) content for content quality
 - Wrote and evaluated prompts to label topics for content, and the pipeline to create new [topics](https://www.quora.com/topic/Claude-Fable-5-AI-model)
 
-- Languages and tools: Python, agent skills, Trino/PrestoSQL, PyTorch
+- Languages and tools: Python, agent skills, Trino/PrestoSQL
 - Technical domains: AI engineering, LLMs, AI tooling, recommendation systems, A/B testing
 
 
 ## Projects
 
+**QuickGameBench**
+<br>
+Fast baseline [evaluation](https://quickgamebench.com) of realtime AI agents, humans score 0.792, Skydive scores 0.605
+
 **NVIDIA Nemotron Model Reasoning Challenge**
 <br>
 Won the Open Progress Prize ([publication](https://www.kaggle.com/competitions/nvidia-nemotron-model-reasoning-challenge/discussion/689915), [demo](https://nemotron.huikang.dev/metrics.html?logpath=06-07-03-07)) (April 2026)
 
-**ARC Prize**
+**ARC Prize 2026**
 <br>
-Ranked [4th](https://x.com/ExampleTestcase/status/2072108200019824890) at milestone 1 of the ongoing ARC-AGI-3 competition
-<br>
-Worked on ARC-AGI-2 in 2025, crafted [solutions](https://arc.huikang.dev/) ([writeup](https://blog.huikang.dev/2025/11/04/arc-agi-2-attempt.html))
+Finetuned [models](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/public-lb-41-cache-eviction-and-fp4-kv-cache), ranked 38th, was first to 20 [points](https://x.com/ExampleTestcase/status/2103690737108078645)
 
 **AI Mathematical Olympiad**
 <br>
@@ -83,13 +88,10 @@ Previously participated in AIMO 1 ([code](https://www.kaggle.com/code/huikang/co
 <br>
 Published the [widely used](https://www.kaggle.com/competitions/konwinski-prize/discussion/561695) baseline [notebook](https://www.kaggle.com/code/huikang/starter-notebook-select-patch-verify). Ranked [7th](https://www.kaggle.com/competitions/konwinski-prize/discussion/557148#3150849) on the public leaderboard
 
-**Meta AI Hacker Cup**
+
+**Competitive Programming**
 <br>
-Competed in Meta's AI competitive programming challenge in [2024](https://github.com/tonghuikang/meta-ai-hackercup-2024) ([3rd place](https://www.facebook.com/codingcompetitions/hacker-cup/2024/final-round/scoreboard?track=AI_CLOSED_TRACK)) and [2025](https://github.com/tonghuikang/meta-ai-hackercup-2025)
-
-**LeetCode** - peak rating <a href="https://leetcode.cn/u/tonghuikang/">2992</a> (March 2022)
-
-**Codeforces** - peak rating <a href="https://codeforces.com/profile/huikang">2235</a> (July 2022)
+LeetCode peak rating <a href="https://leetcode.cn/u/tonghuikang/">2992</a> (March 2022), Codeforces peak rating <a href="https://codeforces.com/profile/huikang">2235</a> (July 2022)
 
 
 ## Writing
@@ -100,13 +102,11 @@ Product - instruction [delivery](https://blog.huikang.dev/2025/10/20/delivering-
 
 Drawings - animated [FlashAttention](https://tonghuikang.github.io/flash-attention-animation/), [decoder](https://github.com/tonghuikang/llm_architecture) layer, [X algorithm](https://tonghuikang.github.io/x-algorithm/retrieval.html)
 
-AI Coding - [mindset](https://blog.huikang.dev/2025/06/30/mindset-for-ai-software-engineering.html) changes, what AI [needs](https://blog.huikang.dev/2025/06/09/how-to-help-your-ai-software-engineer-succeed.html), how to [improve](https://blog.huikang.dev/2025/09/14/improve-ai-software-engineering.html)
-
 
 ## Education
 
 **Singapore University of Technology and Design**
 `May 2017 - Aug 2021`<br>
-Engineering Systems and Design, Minor in Computer Science, GPA 4.61/5.00
+Bachelors in Engineering Systems and Design, Minor in Computer Science, GPA 4.61/5.00
 
-- Currently on H-1B until June 2028. Also eligible for the H-1B1 Singapore visa (no [lottery](https://www.dol.gov/agencies/whd/immigration/h1b1), no [100k fee](https://www.facebook.com/photo/?fbid=1236782038492934))
+- Currently on H-1B until June 2028. Also eligible for the H-1B1 Singapore visa (no [lottery](https://www.dol.gov/agencies/whd/immigration/h1b1))
