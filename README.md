@@ -17,9 +17,7 @@ Please see the [differences](https://github.com/elipapa/markdown-cv/compare/mast
 
 # Why do I use this
 
-Due to a phenomenon called [regression toward the mean](https://en.wikipedia.org/wiki/Regression_toward_the_mean), every time after I update my [Codeforces rating](https://codeforces.com/profile/huikang) on my resume, my rating drops. I would want a solution that automatically updates my Codeforces rating. This is the simplest solution that I could engineer.
-
-Moreover, I would like to provide information of varying degree for different recipients. If you provide the [correct passcode](https://resume.huikang.dev/?passcode=classics) you may get my contact information, among other more personal information.
+I would like to provide information of varying degree for different recipients. If you provide the [correct passcode](https://resume.huikang.dev/?passcode=classics) you may get my contact information, among other more personal information.
 
 
 # Alternative Solutions
@@ -40,6 +38,6 @@ Please be aware of which parties will you be sending your private information to
 
 # Should you use my template
 
-Unless you obsess over the display of accurate competitive programming ratings, or a simple solution on sharing your web resume with varying privacy settings, I think you should just use the templates from the Discord channel.
+Unless you want a simple solution for sharing your web resume with varying privacy settings, I think you should just use the templates from the Discord channel.
 
 Otherwise, feel free to use my template!
